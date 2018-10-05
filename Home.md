@@ -2,3 +2,5 @@ Cutter radius compensation CRC is a very useful feature when creating tool paths
 
 I have put a lot of work into a commercial cnc controller system, but I have primarily used grbl on my personal machine. It's great software, and covers most of what users need. One thing that would be useful, and I hope get it out of what many refer to as the 'toy' category is cutter compensation. So without further blathering.. Lets get to the guts of how this CRC works. 
 
+Follow through the pages of this wiki to get a good understanding of how this system works.
+
