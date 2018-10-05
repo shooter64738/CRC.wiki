@@ -17,3 +17,6 @@ With a pair of offsets, we can now determine where that first motion needed to e
 
 If we follow the same algorithm for the second motion, we come up with the same thing, with one exception. Since we are already offset to the path with compensation the second segment does not move at an angle. 
 ![](https://github.com/shooter64738/CRC/blob/master/stage%205.png)
+
+Have you noticed the problem in the above motion? The segments are disconnected, how can that be? Well this is one of those problems that wont solve its self. When we processed segment 1's motion, we knew that we were approaching an outside corner. So we simply generated an arc to connect the two. Now there are multiple ways to do this, but I chose what I think is the simplest approach, and least math intensive. We know the arc origin point (its the target point of segment 1), and we know the arc's target point (its the origin point of segment 2) We also know its center point (amazingly, its always going to be the programmed end point of segment 1) and we know its radius (also amazingly it will always be the radius of the tool). SO here it is, and we didnt even have to calculate anything!
+![](https://github.com/shooter64738/CRC/blob/master/stage%206.png)
