@@ -8,3 +8,5 @@ When we connect segment 2 to segment 3, we will already have an origin for segme
 We can see a few things now that we have placed an arc over our path's. First we see that the segment 2, is almost entirely eliminated. The algorithm will determine this path is eliminated because it will see that the arc intersects the offset path at a point that is only .0003 from the origin. If the length of a segment is below a threshold (which I set at .001 because my machine resolution is about .001 inches). then it removes that segment. If its longer than .001 then it will be left in. The machine will move that .001 and then it will be at the arcs offset origin. Now we know where to stop segment 2, and start segment 3. We set segment 2's target, and set segment 3's origin. 
 
 (Of note you can see that the arc will interfere much further in the path, but we are going to address that later.)
+
+![](https://github.com/shooter64738/CRC/blob/master/stage%208.png)
