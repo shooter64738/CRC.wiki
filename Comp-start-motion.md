@@ -13,3 +13,7 @@ After a new motion line is added, we do the same thing again. Determine the path
 ![](https://github.com/shooter64738/CRC/blob/master/stage%203.png)
 
 With a pair of offsets, we can now determine where that first motion needed to end. First, do the offset lines cross? If they do, the corner must be inside. If they do not cross, then the corner must be an outside. (There is another method for inside/outside corners as well. We will get into that later) If the corners do cross, the point that they cross is where the first motion must go to. The line crossing math determines this, and gives us an X/Y coordinate for it. We can now execute the first motion, and have it move to the compensated point where the lines cross. This will cause the first motion (as exepected with CRC) to move at an angle. 
+![](https://github.com/shooter64738/CRC/blob/master/stage%204.png)
+
+If we follow the same algorithm for the second motion, we come up with the same thing, with one exception. Since we are already offset to the path with compensation the second segment does not move at an angle. 
+![](https://github.com/shooter64738/CRC/blob/master/stage%205.png
