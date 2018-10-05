@@ -1,0 +1,2 @@
+Here we see the basic program path. Take note of the start point, and the end point of segments 1 and 2. We are starting compensation on the LEFT of the program path. Meaning the cutter should move to, and remain on the left side of the program path. 
+![](https://github.com/shooter64738/CRC/blob/master/stage%201.png)
