@@ -11,3 +11,5 @@ How does it know that the offset lines should be vertical? It knows what directi
 
 After a new motion line is added, we do the same thing again. Determine the path angle of the motion. (We know the target point programmed by the previous line, which becomes this new points origin) The target point of the second path gives us the ability to again calculate the path angle, and add/subtract 90*
 ![](https://github.com/shooter64738/CRC/blob/master/stage%203.png)
+
+With a pair of offsets, we can now determine where that first motion needed to end. First, do the offset lines cross? If they do, the corner must be inside. If they do not cross, then the corner must be an outside. (There is another method for inside/outside corners as well. We will get into that later) If the corners do cross, the point that they cross is where the first motion must go to. The line crossing math determines this, and gives us an X/Y coordinate for it. We can now execute the first motion, and have it move to the compensated point where the lines cross. This will cause the first motion (as exepected with CRC) to move at an angle. 
