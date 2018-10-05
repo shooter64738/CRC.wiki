@@ -7,3 +7,7 @@ When the controller reads the line 'G42X1Y0', It only knows that you want to mov
 
 Even though we can't move, there are some things we can do. We can create the offsets for the compensated path, but only for this line segment. Notice we have added offset lines to segment 1 below. 
 ![](https://github.com/shooter64738/CRC/blob/master/stage%202.png)
+How does it know that the offset lines should be vertical? It knows what direction these lines need to project, because it calculates the path angle between origin (where the machine or planner is) and target (where the program line told us to move. Once the path angle is calculated, it only needs to add 90* or subtract 90* from the angle to get the correct offsetting angle. Add/subtract 90* is dictated by side (left or right). This motion is now in a hold state, until we get another motion line. 
+
+After a new motion line is added, we do the same thing again. Determine the path angle of the motion. (We know the target point programmed by the previous line, which becomes this new points origin) The target point of the second path gives us the ability to again calculate the path angle, and add/subtract 90*
+![](https://github.com/shooter64738/CRC/blob/master/stage%203.png)
