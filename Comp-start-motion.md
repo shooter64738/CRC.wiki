@@ -16,4 +16,4 @@ With a pair of offsets, we can now determine where that first motion needed to e
 ![](https://github.com/shooter64738/CRC/blob/master/stage%204.png)
 
 If we follow the same algorithm for the second motion, we come up with the same thing, with one exception. Since we are already offset to the path with compensation the second segment does not move at an angle. 
-![](https://github.com/shooter64738/CRC/blob/master/stage%205.png
+![](https://github.com/shooter64738/CRC/blob/master/stage%205.png)
