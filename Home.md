@@ -1,0 +1,1 @@
+Cutter radius compensation CRC is a very useful feature when creating tool paths for milling a part in 2d or 2.5d space. There are a few ways to implement CRC. The most common way that I am aware of is to place a circle at the programmed target point. Then find a point that is tangent to that circle and the origin point of the path. 
