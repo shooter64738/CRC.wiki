@@ -1,0 +1,1 @@
+Right compensation follows the same principals as left, except that it keeps the cutter to the right of the programmed path. The only real difference I want to show here is that the interior of arcs are connected differently on right compensation. 
