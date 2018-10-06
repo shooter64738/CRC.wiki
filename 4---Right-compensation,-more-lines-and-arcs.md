@@ -14,5 +14,7 @@ Now that we have connected segment 2, to segment 3, hopefully you understand how
 As we finish up the arc for segment 3, we come around to segment 4. Since we were looking ahead we already know where segment 3 is supposed to end. Segment 3 ends at the arcs interior point, and we have calculated the origin point for segment 4, but we know they are not connected. All we do again is create an arc, with a center at the end point of the programmed arc again, a radius this size of the tool radius, with a start point that originates at segment3's end, and ends at segment 4's origin.
 ![](https://github.com/shooter64738/CRC/blob/master/stage%2013.png)
 
-Once again we repeat this process again, and we see that we have another outside corner, to connect to segment 5. I created this path for right compensation so there were no errors in this program like there was when we went through left compensation. 
+Once again we repeat this process, and we see that we have another outside corner, to connect to segment 5. I created this path for right compensation so there were no errors in this program like there was when we went through left compensation. 
 ![](https://github.com/shooter64738/CRC/blob/master/stage%2014.png)
+To finish this up, we move to the offset target at segment 5. One last time we turn an arc around the outside corner. We turn cutter comp off with G40X0Y0 and the machine moves back to 0,0 at an angle and the program is finished!
+![](https://github.com/shooter64738/CRC/blob/master/stage%2015.png)
