@@ -4,3 +4,5 @@ Below you can see we have created the offset lines on segment 1, and on segment 
 We have again arrived at the pesky arc. This is going to be a little different than the outside arc we covered earlier. 
 
 First we will setup an extension to the arc. I did this the same way I did the lines. I added an offset 90* off angle between the origin and the destination. Interior arcs have 2 directions we need to be aware of. There is an entry direction that is in the same plane and positive to the bulge angle of the arc. (In other words it is the same angle as 90* from the path angle, and it runs from the center to the edge of the arc.) There is an exit direction that is the inverse of the entry direction. There is also the direction that the path its self is running. There are also 2 interior points to an arc. These are points parallel to the angle from origin to target but the extend from the origin toward the center, and from target toward the center. These interior points are a length equal to the tool radius. 
+
+![](https://github.com/shooter64738/CRC/blob/master/stage%2011.png)
