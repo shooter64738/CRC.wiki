@@ -7,4 +7,5 @@ First we will setup an extension to the arc. I did this the same way I did the l
 
 ![](https://github.com/shooter64738/CRC/blob/master/stage%2011.png)
 
-By examining the drawing above you can see how the arc points are constructed. These points are now going to be put to good use. You can see where segment 2's target point ends. Even though we are connecting to an interior arc, we are creating an outside corner. Now to establish that corner, all we have to do is create an arc that begins at the arc origin offset, ends at the arcs interior origin arc set, is centered at the programmed point for the arc to begin, and is a radius the size of the tool. The diagram below should clear this up if you dont quite understand. 
+By examining the drawing above you can see how the arc points are constructed. These points are now going to be put to good use. You can see where segment 2's target point ends. Even though we are connecting to an interior arc, we are creating an outside corner. Now to establish that corner, all we have to do is create an arc that begins at the arc origin offset, ends at the arcs interior origin arc set, is centered at the programmed point for the arc to begin, and is a radius the size of the tool. The diagram below should clear this up if you don't quite understand. 
+![](https://github.com/shooter64738/CRC/blob/master/stage%2012.png)
