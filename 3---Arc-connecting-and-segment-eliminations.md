@@ -9,7 +9,7 @@ We can see a few things now that we have placed an arc over our path's. First we
 
 (Of note you can see that the arc will interfere much further in the path, but we are going to address that later.)
 
-Once again, we crate the offset lines for our path, then we see where the current path (segment 3) will intersect or forward path (segment 4) at the arc. Segment 5 also intersects the arc, but that is not what is noted in the drawing. Its the crossing of segment 4's offset, NOT segment 5's programmed path. 
+Once again, we create the offset lines for our path, then we see where the current path (segment 3) will intersect our forward path (segment 4) at the arc. Segment 5 also intersects the arc, but that is not what is noted in the drawing. Its the crossing of segment 4's offset, NOT segment 5's programmed path. 
 ![](https://github.com/shooter64738/CRC/blob/master/stage%208.png)
 
 So now to execute segment 3, all we need to do is execute the arc we created. Its a .75 unit arc instead of a .5 unit arc, and that will keep our tool .25 away from the outside of the arc. So far so good. 
@@ -17,6 +17,6 @@ So now to execute segment 3, all we need to do is execute the arc we created. It
 What do we do about segment 5 and the compensated arc crossing the programmed path? Well, there is nothing we can do about it. You simply should not have programmed the part with a gap so small between the arc (segment 3) and segment 5, or you should have used a smaller tool. So what will the algorithm do? Well It will not throw an error. It will just do its best to cut what you told it to cut. When it reaches the end of segment 4, it will attempt to move to segment 5's origin point, but segment 5's origin point is going to go beyond segment 4's origin point. So we COULD throw an error here. I have chosen not to. What I chose to do, was to stay where it is, and simply travel to the target offset location for segment 5. So it will become a diagonal move. Yes the part will be ruined if you didn't run a test first. To correct it all you would need is a .125 cutter and it could fit in that space and cut into the arc to segment 4's target, and then move to segment 5's origin offset. 
 ![](https://github.com/shooter64738/CRC/blob/master/stage%209.png)
 
-So thats pretty much it in a nut shell. This has been just the left comp of a path. To trace the interior of a path, just switch to right compensation. The math is similar. It turns an offset line (instead of an arc and tangent line) and then connects those 2 lines together. There was a lot to it, and I have spent the better part of a year working this out. Im sure improvements could be made to it. All thats left now is a look ahead parser for grbl to implement this.
+So that's pretty much it in a nut shell. This has been just the left comp of a path. To trace the interior of a path, just switch to right compensation. The math is similar. It turns an offset line (instead of an arc and tangent line) and then connects those 2 lines together. There was a lot to it, and I have spent the better part of a year working this out. I'm sure improvements could be made to it. All that's left now is a look ahead parser for grbl to implement this.
 
 Next page will cover right compensation of the same path. This will cover the interior arcs, line segments, and several outside corners. 
