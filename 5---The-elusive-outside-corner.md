@@ -1,0 +1,5 @@
+CRC gets tricky when you need to connect 2 points together at an outside corner. This is the preferred method to connect 2 paths because it does not 'over shoot' a linear travel to move the cutter in line with the next path. I took several approaches to outside corners but ultimately I came up with this (fairly) simple solution. 
+1. I dont care if its an outside corner or an inside corner.
+2. It doesnt matter if the forward path is going down or up, or what direction the current path is relative to the forward path.
+3. who cares if its a line connecting to an arc, arc to line, arc to arc, or line to line. 
+The simple fact is (at least as far as I can tell in testing) if the current path compensated target point is not exactly the same as the forward path origin point, then the segments are not connected. How much 'not connected' is enough to create a connecting arc? Well I don't know that for sure. Right now if the distance between the points is more than .001" then it will create an arc. So to clarify this, let me show you in the following diagrams.
