@@ -8,3 +8,5 @@ As you can see in the drawing the compensated path (we are running left side com
 
 ![](https://github.com/shooter64738/CRC/blob/master/os-corner2.png)
 Above is what humans would call an outside corner. As you can clearly see, the compensation offset paths have no intersection. So it must be an outside corner because the current path target, and the forward path origin are at different places. Since the distance between these 2 points is >.001" a connecting arc will be generated. .001 is probably a little tight. You may want something like .1 instead. 
+<br>
+This works with arcs or lines, or any combination of them. 
